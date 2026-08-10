@@ -3,6 +3,7 @@
 
 | Date | Protocol / Project | Platform | Finding Description | Severity |
 | :--- | :--- | :--- | :--- | :---: |
+| **Jul '26** | BattleChain Confidence Pools | Cyfrin | permanently drains tracked bonus breaking CORRUPTED accounting| 🟢 **Low** |
 | **Jun '25** | DODO Cross-Chain DEX | Sherlock | Lack of Replay Protection Enables Double-Spending | 🔴 **High** |
 | **May '25** | LEND | Sherlock | Inverted Liquidation Parameters | 🔴 **High** |
 | **May '25** | LEND | Sherlock | Cross-Chain Collateral Exploit Allows Unlimited Unbacked Loans | 🔴 **High** |
